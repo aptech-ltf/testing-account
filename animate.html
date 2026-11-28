@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+.container{
+    width:150px;
+    height:150px;
+    background-color:green;
+    position:relative;
+
+}
+.animate{
+     /* width:; */
+            /* height:20px; */
+            background-color:black;
+            color:white;
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+            font-size:20px;
+            padding:10px;
+}
+
+    </style>
+</head>
+<body>
+    <button class="animate">Click to animate</button>
+    
+    <br><br>
+    <div class="container">
+test
+    </div>
+
+    <script src="./jquery.js"></script>
+    <script>
+        $(document).ready(function(){
+                $('.animate').click(function(){
+
+                    // alert('test');
+                    $('.container').animate({left:'100px'},2000);
+                    $('.container').animate({top:'100px'},2000);
+                    $('.container').animate({left:'0px'},2000);
+                    $('.container').animate({top:'0px'},2000);
+                    // $('.container').animate({left:'200px'});
+                })
+        })
+    </script>
+</body>
+</html>

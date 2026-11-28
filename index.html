@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .btn{
+               margin: 10px 4px;
+               width: 200px;
+               height:40px;
+               border-radius: 10px;
+               background-color: burlywood;
+               font-size: 20px;
+                text-transform: capitalize;
+                font-weight: 600;
+                cursor:pointer;
+                
+            }
+            
+            .btn:hover{
+                background-color: rgb(240, 178, 98);
+                text-decoration: underline;
+        }
+        .box{
+            margin: 10px 0px;
+            display: flex;
+            width:200px;
+            height:200px;
+            border-radius: 10px;
+            align-items: center;
+            justify-content: center;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            font-size: 30px;
+            text-transform: capitalize;
+            font-style: italic;
+            color:whitesmoke ;
+            font-weight: 900;
+            border: 2px solid black;
+            -webkit-text-stroke:1px black;
+            /* text-shadow: x-offset y-offset blur-radius color; */
+text-shadow: 10px 10px 10px rgba(0, 0, 0, 0.7);
+
+
+        }
+
+        #red{
+                background-color: red;
+        }
+
+        #green{
+                background-color: green;
+        }
+        #blue{
+                background-color: blue;
+        }
+
+    </style>
+</head>
+<body>
+     <button id="btn" class="btn">Fade Out</button> 
+     <button id="btn2" class="btn">Fade In</button> 
+     <button id="btn3" class="btn">Fade Toggle</button> 
+    <!-- <h1 id="heading">Aptech Learning</h1> -->
+
+
+
+    <div class="box" id="red">box - 1</div>
+    <div class="box" id="green">box - 2</div>
+    <div class="box" id="blue">box - 3</div>
+
+
+
+
+
+
+    <script src="./jquery.js"></script>
+    <script>
+        $(document).ready(function(){
+            // console.log('test');
+            $('#btn').click(function(){
+                $('#red').fadeOut(1000);
+                $('#green').fadeOut(2000);
+                $('#blue').fadeOut(3000);
+                // $('.box').fadeOut(3000);
+            })
+
+
+
+
+            $('#btn2').click(function(){
+                $('#red').fadeIn(1000)
+                $('#green').fadeIn(2000)
+                $('#blue').fadeIn(3000)
+            })
+
+            $('#btn3').click(function(){
+                $('#red').fadeToggle(1000)
+                $('#green').fadeToggle(2000)
+                $('#blue').fadeToggle(3000)
+                
+            })
+
+
+
+        });
+    </script>
+</body>
+</html>
